@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>기도의 곁 정책 안내</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f7f1e6; --ink:#1b130a; --sub:#6b5d47; --muted:#8e8265; --rule:#d9cdb1; --gold:#b8893d; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#12100b; --ink:#f1e9d6; --sub:#b7ab91; --muted:#7e7359; --rule:#3a3327; --gold:#d4a45d; }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; }
+    body {
+      background: var(--bg); color: var(--ink);
+      font-family: 'Noto Serif KR', serif; line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    }
+    main { max-width: 480px; padding: 56px 24px; text-align: center; }
+    .eyebrow { font-size: 11px; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; }
+    h1 { font-size: 32px; letter-spacing: -0.6px; margin: 8px 0 12px; font-weight: 400; }
+    .tagline { font-size: 14px; color: var(--sub); margin: 0 0 20px; }
+    .meta { font-size: 12px; color: var(--muted); letter-spacing: 1px; margin-bottom: 32px; }
+    .group { font-size: 11px; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; margin: 28px 0 10px; }
+    .links { display: flex; flex-direction: column; gap: 12px; }
+    a.tile {
+      display: block; padding: 18px 16px; border: 0.6px solid var(--rule); border-radius: 4px;
+      color: var(--ink); text-decoration: none; transition: border-color 0.2s;
+    }
+    a.tile:hover { border-color: var(--gold); }
+    a.tile .label { display: block; font-size: 11px; color: var(--gold); letter-spacing: 2px; margin-bottom: 4px; }
+    a.tile .name { font-size: 16px; }
+    .footer { margin-top: 56px; font-size: 11px; color: var(--muted); letter-spacing: 1px; line-height: 1.8; }
+    .footer a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Pray Aloud</div>
+    <h1>기도의 곁 정책 안내</h1>
+    <p class="tagline">준비된 기도문을 소리 내어 읽으며 기도하는 앱입니다.<br />함께 읽는 목소리는 미리 만들어 둔 AI 낭독 음성입니다. 지금 접속한 사람이 아닙니다.<br />기도문은 AI의 도움을 받아 썼습니다.</p>
+    <div class="meta">기도의 곁 · com.hasegi.prayaloud<br />© 2026 Hasegi Inc.</div>
+
+    <div class="links">
+      <a class="tile" href="./terms/"><span class="label">Terms</span><span class="name">이용약관</span></a>
+      <a class="tile" href="./privacy/"><span class="label">Privacy</span><span class="name">개인정보 처리방침</span></a>
+      <a class="tile" href="./licenses/"><span class="label">Sources</span><span class="name">출처와 라이선스</span></a>
+      <a class="tile" href="./support/"><span class="label">Support</span><span class="name">문의와 지원</span></a>
+    </div>
+
+    <div class="footer">개발팀  ·  문의 <a href="mailto:hasegi.cs@gmail.com">hasegi.cs@gmail.com</a></div>
+  </main>
+</body>
+</html>
